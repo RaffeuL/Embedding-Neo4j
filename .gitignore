@@ -1,0 +1,15 @@
+# Volumes do Docker / Neo4j
+data/
+logs/
+import/
+plugins/
+
+# Arquivos de variáveis de ambiente
+.env
+
+# Ignorar pastas de build e pacotes (Exemplo para C# / .NET)
+bin/
+obj/
+.vs/
+node_modules
+git 
